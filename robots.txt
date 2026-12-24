@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smalltownearning.github.io/small-town-earning/sitemap.xml
