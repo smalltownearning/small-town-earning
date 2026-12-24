@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="hi" data-theme="saffron">
+<html lang="hi" data-theme="golden">
 <head><meta name="google-adsense-account" content="ca-pub-6123760491306290">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Small Town Earning - छोटे शहरों और गांवों के युवाओं के लिए ऑनलाइन स्किल्स, फ्रीलांसिंग, AI टूल्स और डिजिटल बिजनेस की आसान हिंदी गाइड।">
-  <meta name="theme-color" content="#0d2b2e">
+  <meta name="theme-color" content="#1A1A1A">
   <title>Small Town Earning | छोटे शहर से बड़े सपने</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1086,283 +1086,182 @@
       .saved-badge-btn .saved-label { display: none; }
     }
   
-/* ============================================================
-   SMALL TOWN EARNING — EARTHY WARM HOMEPAGE OVERRIDES
-   ============================================================ */
-:root, [data-theme="saffron"] {
-  --bg: #fff8ec;
-  --bg-alt: #f5ead7;
-  --surface: #fffdf8;
-  --surface-soft: #f8eedc;
-  --ink: #3b2a1e;
-  --ink-soft: #65472f;
-  --muted: #806b55;
-  --line: #ead8bd;
-  --accent: #d4a017;
-  --accent-hover: #b8860b;
-  --accent-soft: #fff0b8;
-  --accent-text: #7a5600;
-  --hero-bg: linear-gradient(135deg, #3b2a1e 0%, #5b3923 52%, #7a4b28 100%);
-  --hero-accent: #f4cf52;
-  --topbar-bg: #3b2a1e;
-  --topbar-text: #fff2d2;
-  --footer-bg: #3b2a1e;
-  --shadow-sm: 0 6px 20px rgba(59,42,30,.07);
-  --shadow: 0 18px 46px rgba(59,42,30,.12);
-  --shadow-lg: 0 28px 70px rgba(59,42,30,.18);
-  --glass: rgba(255,253,248,.94);
+/* =========================================================
+   GOLDEN DUNE — Small Town Earning visual redesign
+   Palette: Gold #FFB400 / Black #1A1A1A / Orange #FF5E3A
+   ========================================================= */
+html[data-theme]{
+  --bg:#FFF9ED !important;
+  --bg-alt:#FFF1D2 !important;
+  --surface:#FFFFFF !important;
+  --surface-soft:#FFF7E5 !important;
+  --ink:#1A1A1A !important;
+  --ink-soft:#3D3428 !important;
+  --muted:#6B6256 !important;
+  --line:#E9DCC5 !important;
+  --accent:#FFB400 !important;
+  --accent-hover:#E79E00 !important;
+  --accent-soft:#FFF0BF !important;
+  --accent-text:#6A4300 !important;
+  --hero-bg:#1A1A1A !important;
+  --hero-accent:#FFB400 !important;
+  --topbar-bg:#111111 !important;
+  --topbar-text:#FFE8A6 !important;
+  --footer-bg:#151515 !important;
+  --shadow-sm:0 8px 24px rgba(26,26,26,.07) !important;
+  --shadow:0 18px 50px rgba(26,26,26,.10) !important;
+  --shadow-lg:0 30px 80px rgba(26,26,26,.18) !important;
+  --glass:rgba(255,255,255,.92) !important;
 }
+body{background:var(--bg) !important;color:var(--ink) !important;}
+.topbar{background:#111 !important;color:#FFE8A6 !important;}
+header{background:rgba(255,255,255,.96) !important;border-bottom:1px solid #E9DCC5 !important;}
+.logo-mark{background:#FFB400 !important;color:#1A1A1A !important;}
+.logo strong,.brand strong{color:#1A1A1A !important;}
+.logo span,.brand span{color:#FF5E3A !important;}
+.nav-links a{color:#3D3428 !important;}
+.nav-links a:hover,.nav-links a.active{background:#FFF0BF !important;color:#1A1A1A !important;}
+.nav-cta{background:#1A1A1A !important;color:#FFF !important;border-color:#1A1A1A !important;}
+.menu-toggle{color:#1A1A1A !important;border-color:#E9DCC5 !important;background:#FFF !important;}
 
-body {
+.gd-hero{
+  position:relative; overflow:hidden; color:#fff; background:#1A1A1A;
+  padding:76px 0 70px; isolation:isolate;
+}
+.gd-hero::before{
+  content:""; position:absolute; inset:0; z-index:-2;
   background:
-    radial-gradient(circle at 8% 10%, rgba(212,160,23,.10), transparent 24%),
-    radial-gradient(circle at 92% 40%, rgba(122,154,91,.10), transparent 25%),
-    var(--bg);
+    radial-gradient(circle at 15% 20%, rgba(255,180,0,.22), transparent 34%),
+    radial-gradient(circle at 90% 80%, rgba(255,94,58,.20), transparent 32%);
 }
-header { box-shadow: 0 4px 20px rgba(59,42,30,.06); }
-.brand-mark {
-  background: linear-gradient(135deg,#d4a017,#7a9a5b);
-  border-radius: 14px;
+.gd-hero::after{
+  content:""; position:absolute; width:520px; height:520px; right:-190px; top:-220px;
+  border:1px solid rgba(255,180,0,.28); border-radius:50%;
+  box-shadow:0 0 0 70px rgba(255,180,0,.035),0 0 0 140px rgba(255,180,0,.025);
+  z-index:-1;
 }
-.nav-cta, .btn {
-  background: #d4a017;
-  color: #3b2a1e;
-  box-shadow: 0 8px 22px rgba(212,160,23,.24);
+.gd-grid{
+  display:grid; grid-template-columns:1.02fr .98fr; gap:54px; align-items:center;
 }
-.nav-cta:hover, .btn:hover { background:#b8860b; color:#fffdf8; }
-.btn-light { background:#fffdf8; color:#3b2a1e; }
-.btn-light:hover { background:#fff2d2; color:#3b2a1e; }
+.gd-kicker{
+  display:inline-flex; align-items:center; gap:8px; padding:8px 13px;
+  border:1px solid rgba(255,180,0,.35); border-radius:999px;
+  color:#FFCF58; background:rgba(255,180,0,.08); font-size:11px;
+  font-weight:900; letter-spacing:.7px; text-transform:uppercase;
+}
+.gd-title{
+  margin:20px 0 18px; font-size:clamp(42px,6vw,76px); line-height:1.02;
+  letter-spacing:-2.5px; font-weight:900; max-width:760px;
+}
+.gd-title span{color:#FFB400;}
+.gd-copy{max-width:620px; color:rgba(255,255,255,.80); font-size:17px; line-height:1.75; margin:0 0 28px;}
+.gd-actions{display:flex; flex-wrap:wrap; gap:12px;}
+.gd-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-height:50px; padding:0 20px; border-radius:14px; text-decoration:none;
+  font-weight:900; border:1px solid transparent; transition:.2s ease;
+}
+.gd-btn-primary{background:#FFB400;color:#1A1A1A;box-shadow:0 12px 30px rgba(255,180,0,.18);}
+.gd-btn-primary:hover{transform:translateY(-2px);background:#FFC43D;}
+.gd-btn-secondary{background:#FF5E3A;color:#fff;}
+.gd-btn-secondary:hover{transform:translateY(-2px);background:#F24D2D;}
+.gd-trust{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px;color:rgba(255,255,255,.68);font-size:12px;}
+.gd-trust span{display:inline-flex;align-items:center;gap:7px;}
+.gd-photo-wrap{position:relative;}
+.gd-photo{
+  position:relative; overflow:hidden; border-radius:28px; border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 32px 90px rgba(0,0,0,.42); transform:rotate(1deg);
+  background:#292929;
+}
+.gd-photo img{display:block;width:100%;height:490px;object-fit:cover;object-position:center;}
+.gd-photo::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.02) 35%,rgba(0,0,0,.58) 100%);
+}
+.gd-photo-label{
+  position:absolute; z-index:2; left:18px; right:18px; bottom:18px;
+  display:flex; justify-content:space-between; gap:10px; align-items:end;
+}
+.gd-photo-label strong{font-size:19px;line-height:1.2;}
+.gd-photo-label small{display:block;color:rgba(255,255,255,.72);margin-top:4px;}
+.gd-badge{
+  background:#FFB400;color:#1A1A1A;padding:9px 11px;border-radius:12px;font-size:11px;font-weight:900;
+  white-space:nowrap;
+}
+.gd-float{
+  position:absolute; z-index:3; background:#fff; color:#1A1A1A; border-radius:16px;
+  padding:12px 14px; box-shadow:0 18px 40px rgba(0,0,0,.25); font-size:12px; font-weight:800;
+}
+.gd-float.one{left:-20px;top:34px;}
+.gd-float.two{right:-18px;bottom:28px;background:#FF5E3A;color:#fff;}
 
-.hero {
-  position: relative;
-  overflow: hidden;
-  min-height: 570px;
-  background: var(--hero-bg);
-  padding: 72px 0 76px;
+.gd-routes{padding:74px 0 40px;background:#FFF9ED;}
+.gd-section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px;}
+.gd-kicker-dark{color:#8A5A00;font-size:11px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;}
+.gd-section-head h2{margin:7px 0 0;font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-1.2px;}
+.gd-section-head p{max-width:520px;color:#6B6256;margin:0;line-height:1.7;font-size:14px;}
+.gd-route-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;}
+.gd-route{
+  background:#fff;border:1px solid #E9DCC5;border-radius:20px;padding:20px;min-height:190px;
+  box-shadow:0 8px 24px rgba(26,26,26,.05);transition:.2s ease;position:relative;overflow:hidden;
 }
-.hero::before {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:
-    radial-gradient(circle at 16% 30%, rgba(212,160,23,.20), transparent 28%),
-    radial-gradient(circle at 92% 75%, rgba(122,154,91,.20), transparent 30%);
-  pointer-events:none;
-}
-.hero-grid {
-  position:relative;
-  z-index:1;
-  grid-template-columns: .86fr 1.14fr;
-  align-items:center;
-  gap:42px;
-}
-.hero h1 {
-  font-family:"Noto Sans Devanagari", sans-serif;
-  font-size: clamp(42px, 5vw, 70px);
-  line-height:1.08;
-  letter-spacing:-2px;
-  color:#fff8ec;
-  margin:14px 0 18px;
-}
-.hero h1 em {
-  color:#f4cf52;
-  font-style:normal;
-}
-.hero-copy {
-  color:#fff2dc;
-  font-size:18px;
-  max-width:570px;
-  line-height:1.8;
-}
-.hero-note { color:#ffe7b2; }
-.eyebrow {
-  background:rgba(255,255,255,.12);
-  border:1px solid rgba(255,255,255,.18);
-  color:#f8d866;
-  border-radius:999px;
-  padding:8px 13px;
-}
-.hero-actions { margin-top:28px; }
-.hero-visual {
-  min-height:420px;
-  position:relative;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-.earning-photo {
-  width:100%;
-  max-width:650px;
-  height:420px;
-  object-fit:cover;
-  object-position:center;
-  border-radius:30px;
-  border:7px solid rgba(255,248,236,.92);
-  box-shadow:0 30px 70px rgba(0,0,0,.28);
-}
-.earning-photo::after { content:""; }
-.earn-badge {
-  position:absolute;
-  right:-12px;
-  bottom:22px;
-  background:#fffdf8;
-  color:#3b2a1e;
-  border:2px solid #d4a017;
-  border-radius:18px;
-  padding:14px 18px;
-  box-shadow:0 15px 35px rgba(0,0,0,.18);
-  font-weight:900;
-}
-.earn-badge span { display:block; color:#7a9a5b; font-size:12px; margin-top:2px; }
+.gd-route::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:#FFB400;}
+.gd-route:nth-child(2)::before,.gd-route:nth-child(5)::before{background:#FF5E3A;}
+.gd-route:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(26,26,26,.10);}
+.gd-route-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#FFF0BF;font-size:22px;margin-bottom:18px;}
+.gd-route h3{font-size:17px;margin:0 0 7px;}
+.gd-route p{font-size:12.5px;line-height:1.65;color:#6B6256;margin:0;}
 
-.stats-strip {
-  background:#fffdf8;
-  border-bottom:1px solid #ead8bd;
-}
-.stat-icon { background:#fff0b8 !important; color:#7a5600 !important; }
+.stats-strip{background:#1A1A1A !important;border-top:1px solid rgba(255,180,0,.15) !important;border-bottom:1px solid rgba(255,180,0,.15) !important;}
+.stat-item{color:#fff !important;}
+.stat-item strong{color:#FFB400 !important;}
+.stat-item span{color:rgba(255,255,255,.62) !important;}
+.stat-icon{background:#2A2418 !important;color:#FFB400 !important;}
 
-#categories {
-  background:linear-gradient(180deg,#fff8ec 0%,#f8eedc 100%);
-  padding-top:78px;
-  padding-bottom:78px;
+section{scroll-margin-top:80px;}
+.section-head h2,h2{color:#1A1A1A !important;}
+.kicker{color:#A56A00 !important;}
+.category,.article-card,.roadmap-card,.step-card,.faq-item,.newsletter,.info-section .card{
+  border-color:#E9DCC5 !important;
 }
-.kicker { color:#a06f00 !important; }
-.section-head h2, .section-head h3 { color:#3b2a1e; }
-.category {
-  background:#fffdf8;
-  border:1px solid #ead8bd;
-  box-shadow:0 12px 30px rgba(59,42,30,.07);
-  border-radius:22px;
-  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+.category:hover,.article-card:hover,.step-card:hover{border-color:#FFB400 !important;box-shadow:0 18px 40px rgba(26,26,26,.09) !important;}
+.category .cat-icon{background:#FFF0BF !important;}
+.btn{background:#FFB400 !important;color:#1A1A1A !important;border-color:#FFB400 !important;}
+.btn:hover{background:#FFC43D !important;}
+.btn-light{background:#1A1A1A !important;color:#fff !important;border-color:#1A1A1A !important;}
+.badge,.live-pill{background:#FFF0BF !important;color:#6A4300 !important;}
+.progress-bar,.range-fill{background:#FFB400 !important;}
+.safe-box,.safety{background:#FFF0BF !important;border-color:#FFD56B !important;}
+footer{background:#151515 !important;}
+footer a:hover{color:#FFB400 !important;}
+
+@media (max-width:1050px){
+  .gd-route-grid{grid-template-columns:repeat(3,1fr);}
+  .gd-grid{grid-template-columns:1fr;gap:34px;}
+  .gd-photo{max-width:720px;margin:auto;}
 }
-.category:hover {
-  transform:translateY(-7px);
-  border-color:#d4a017;
-  box-shadow:0 20px 38px rgba(59,42,30,.13);
+@media (max-width:720px){
+  .gd-hero{padding:54px 0 50px;}
+  .gd-title{font-size:clamp(38px,12vw,58px);letter-spacing:-1.7px;}
+  .gd-copy{font-size:15px;}
+  .gd-photo img{height:390px;}
+  .gd-float.one{left:10px;top:18px;}
+  .gd-float.two{right:10px;bottom:18px;}
+  .gd-section-head{display:block;}
+  .gd-section-head p{margin-top:12px;}
+  .gd-route-grid{grid-template-columns:1fr 1fr;}
 }
-.cat-icon {
-  background:#fff0b8 !important;
-  color:#7a5600 !important;
+@media (max-width:480px){
+  .gd-route-grid{grid-template-columns:1fr;}
+  .gd-photo img{height:330px;}
+  .gd-actions .gd-btn{width:100%;}
 }
 
-.home-earning {
-  padding:78px 0;
-  background:#fffdf8;
-}
-.home-earning-head {
-  display:flex;
-  align-items:end;
-  justify-content:space-between;
-  gap:24px;
-  margin-bottom:30px;
-}
-.home-earning-head h2 {
-  margin:5px 0 8px;
-  font-family:"Noto Sans Devanagari",sans-serif;
-  font-size:clamp(30px,4vw,46px);
-  line-height:1.2;
-  color:#3b2a1e;
-}
-.home-earning-head p { max-width:650px; color:#806b55; margin:0; }
-.earning-grid {
-  display:grid;
-  grid-template-columns:repeat(5,1fr);
-  gap:16px;
-}
-.earning-card {
-  background:#fff8ec;
-  border:1px solid #ead8bd;
-  border-radius:20px;
-  overflow:hidden;
-  box-shadow:0 10px 28px rgba(59,42,30,.07);
-  padding:22px;
-  position:relative;
-}
-.earning-card::before {
-  content:"";
-  position:absolute;
-  top:0;left:0;right:0;height:5px;
-  background:linear-gradient(90deg,#d4a017,#7a9a5b);
-}
-.earning-card .icon {
-  width:50px;height:50px;border-radius:15px;
-  display:grid;place-items:center;
-  background:#fff0b8;font-size:25px;margin-bottom:14px;
-}
-.earning-card h3 { margin:0 0 7px; color:#3b2a1e; font-size:18px; }
-.earning-card p { margin:0; color:#806b55; font-size:13px; line-height:1.65; }
-.earning-card a {
-  display:inline-block; margin-top:14px;
-  color:#8a6200; font-weight:900; font-size:13px;
-}
-
-.people-section {
-  padding:72px 0;
-  background:#f5ead7;
-}
-.people-box {
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:28px;
-  align-items:stretch;
-}
-.story-panel, .safety-panel {
-  background:#fffdf8;
-  border:1px solid #ead8bd;
-  border-radius:26px;
-  padding:30px;
-  box-shadow:0 14px 34px rgba(59,42,30,.07);
-}
-.story-panel h2, .safety-panel h2 {
-  margin:0 0 12px;
-  color:#3b2a1e;
-  font-family:"Noto Sans Devanagari",sans-serif;
-}
-.story-person {
-  display:flex; gap:16px; align-items:center;
-  padding:18px 0; border-bottom:1px dashed #e4ceb0;
-}
-.story-person:last-child { border-bottom:0; padding-bottom:0; }
-.story-avatar {
-  width:54px;height:54px;border-radius:50%;
-  display:grid;place-items:center;
-  background:linear-gradient(135deg,#d4a017,#7a9a5b);
-  color:#fff;font-size:24px;flex:none;
-}
-.story-person strong { display:block;color:#3b2a1e; }
-.story-person span { color:#806b55;font-size:13px; }
-.safe-list { list-style:none; padding:0; margin:18px 0 0; }
-.safe-list li {
-  padding:12px 0 12px 28px;
-  position:relative; color:#65472f;
-}
-.safe-list li::before {
-  content:"✓"; position:absolute;left:0;top:10px;
-  width:20px;height:20px;border-radius:50%;
-  display:grid;place-items:center;
-  background:#dcebd1;color:#3e6a2c;font-weight:900;
-}
-
-@media (max-width: 980px) {
-  .hero-grid { grid-template-columns:1fr; }
-  .hero { padding:58px 0 62px; }
-  .hero-visual { min-height:360px; }
-  .earning-grid { grid-template-columns:repeat(2,1fr); }
-  .people-box { grid-template-columns:1fr; }
-}
-@media (max-width: 620px) {
-  .hero h1 { font-size:42px; letter-spacing:-1px; }
-  .hero-copy { font-size:16px; }
-  .earning-photo { height:330px; border-width:4px; border-radius:22px; }
-  .earn-badge { right:8px; bottom:10px; }
-  .earning-grid { grid-template-columns:1fr; }
-  .home-earning-head { display:block; }
-}
-
-  </style>
+</style>
     <!-- Google AdSense code -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6123760491306290"
      crossorigin="anonymous"></script>
+<meta name="theme-version" content="Golden Dune v1.0">
 </head>
 <body>
   <!-- Top Scroll Progress Bar -->
@@ -1443,27 +1342,83 @@ header { box-shadow: 0 4px 20px rgba(59,42,30,.06); }
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
+
+    <!-- Golden Dune Hero -->
+    <section class="gd-hero" id="home">
+      <div class="container gd-grid">
         <div>
-          <span class="eyebrow">🌱 SMALL TOWN • BIG OPPORTUNITIES</span>
-          <h1>मेहनत से<br><em>कमाई की नई राह!</em></h1>
-          <p class="hero-copy">छोटे शहर और गांव से भी लोग स्किल सीखकर, मोबाइल से काम करके, छोटा कारोबार बढ़ाकर और अपनी मेहनत से आगे बढ़ रहे हैं। सही जानकारी से अपनी शुरुआत करें।</p>
-          <div class="hero-actions">
-            <a class="btn" href="#earning-methods">कमाई के तरीके देखें →</a>
-            <a class="btn btn-light" href="#roadmap">अपना रोडमैप बनाएं</a>
+          <span class="gd-kicker">✦ सीखें • बनाएं • आगे बढ़ें</span>
+          <h1 class="gd-title">छोटे शहर से भी<br><span>बड़ी कमाई</span> संभव है!</h1>
+          <p class="gd-copy">ऑनलाइन स्किल्स सीखिए, सही दिशा समझिए और धीरे-धीरे अपने लिए नए अवसर बनाइए। शुरुआत मोबाइल से हो सकती है — जरूरी है नियमित सीखना और अभ्यास करना।</p>
+          <div class="gd-actions">
+            <a class="gd-btn gd-btn-primary" href="#categories"><span>✦</span> कमाई के तरीके देखें</a>
+            <a class="gd-btn gd-btn-secondary" href="#roadmap"><span>◉</span> आज से सीखना शुरू करें</a>
           </div>
-          <p class="hero-note">🛡️ कोई झूठा वादा नहीं — सीखें, अभ्यास करें और सुरक्षित अवसर चुनें।</p>
+          <div class="gd-trust">
+            <span>✓ कोई कमाई की गारंटी नहीं</span>
+            <span>✓ पहले स्किल, फिर काम</span>
+            <span>✓ शुरुआती लोगों के लिए</span>
+          </div>
         </div>
-        <div class="hero-visual" aria-label="Small town people earning through skills and local work">
-          <img class="earning-photo" src="hero-earning.jpg" alt="छोटे शहर के मेहनतकश लोग मोबाइल, ऑनलाइन काम और छोटे व्यापार से आगे बढ़ते हुए">
-          <div class="earn-badge">💰 मेहनत + हुनर <span>कमाई की शुरुआत यहीं से</span></div>
+
+        <div class="gd-photo-wrap">
+          <div class="gd-float one">📱 मोबाइल से भी शुरुआत</div>
+          <div class="gd-photo">
+            <img src="golden-dune-hero.jpg" alt="छोटे शहर और ग्रामीण भारत के लोग डिजिटल काम और कमाई के अवसर सीखते हुए" loading="eager">
+            <div class="gd-photo-label">
+              <div>
+                <strong>आपका शहर छोटा हो सकता है,<br>आपके सपने नहीं।</strong>
+                <small>Skill • Practice • Opportunity</small>
+              </div>
+              <span class="gd-badge">START SMALL</span>
+            </div>
+          </div>
+          <div class="gd-float two">🔥 आज एक स्किल चुनें</div>
         </div>
       </div>
     </section>
 
-    <!-- Highlights / Stats Strip -->
+    <!-- Golden Dune earning routes -->
+    <section class="gd-routes" aria-labelledby="earning-routes-title">
+      <div class="container">
+        <div class="gd-section-head">
+          <div>
+            <div class="gd-kicker-dark">START WITH ONE</div>
+            <h2 id="earning-routes-title">कमाई के 5 रास्ते</h2>
+          </div>
+          <p>एक साथ सब कुछ सीखने की जरूरत नहीं। अपनी रुचि के हिसाब से एक रास्ता चुनें और उसी पर छोटे-छोटे प्रोजेक्ट बनाकर आगे बढ़ें।</p>
+        </div>
+        <div class="gd-route-grid">
+          <a class="gd-route" href="#articles" data-filter-link="Freelancing">
+            <div class="gd-route-icon">💻</div>
+            <h3>ऑनलाइन काम</h3>
+            <p>Freelancing, digital services और client work की शुरुआती समझ।</p>
+          </a>
+          <a class="gd-route" href="#articles" data-filter-link="Online Business">
+            <div class="gd-route-icon">🏪</div>
+            <h3>छोटा ऑनलाइन बिजनेस</h3>
+            <p>अपनी सेवा, product या local business को digital तरीके से बढ़ाना।</p>
+          </a>
+          <a class="gd-route" href="#articles" data-filter-link="Work From Home">
+            <div class="gd-route-icon">📱</div>
+            <h3>मोबाइल से काम</h3>
+            <p>Mobile-friendly skills जैसे content, design और basic editing।</p>
+          </a>
+          <a class="gd-route" href="#articles" data-filter-link="AI Tools">
+            <div class="gd-route-icon">🤖</div>
+            <h3>AI & Digital Skills</h3>
+            <p>AI tools को सीखकर रोजमर्रा के काम को तेज और बेहतर बनाना।</p>
+          </a>
+          <a class="gd-route" href="#articles" data-filter-link="Free Learning">
+            <div class="gd-route-icon">📚</div>
+            <h3>Free Learning</h3>
+            <p>फ्री resources से सीखें, practice करें और अपना portfolio बनाएं।</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+<!-- Highlights / Stats Strip -->
     <div class="stats-strip">
       <div class="container stats-grid">
         <div class="stat-item">
@@ -1484,89 +1439,6 @@ header { box-shadow: 0 4px 20px rgba(59,42,30,.06); }
         </div>
       </div>
     </div>
-
-
-    <!-- Earning Methods -->
-    <section class="home-earning" id="earning-methods">
-      <div class="container">
-        <div class="home-earning-head reveal">
-          <div>
-            <div class="kicker">कमाई के रास्ते</div>
-            <h2>आपके आसपास भी अवसर हैं</h2>
-            <p>हर किसी की शुरुआत अलग होती है। अपनी रुचि, समय और उपलब्ध साधनों के हिसाब से एक रास्ता चुनें और धीरे-धीरे आगे बढ़ें।</p>
-          </div>
-        </div>
-
-        <div class="earning-grid reveal">
-          <article class="earning-card">
-            <div class="icon">💻</div>
-            <h3>ऑनलाइन काम</h3>
-            <p>कंटेंट, डिजाइन, वीडियो एडिटिंग और दूसरे डिजिटल काम सीखकर क्लाइंट के लिए काम करें।</p>
-            <a href="#articles" data-filter-link="Freelancing">गाइड देखें →</a>
-          </article>
-          <article class="earning-card">
-            <div class="icon">🏪</div>
-            <h3>छोटा व्यापार</h3>
-            <p>दुकान, लोकल सेवा या छोटे ऑनलाइन बिजनेस को मोबाइल और WhatsApp जैसे साधनों से बढ़ाएं।</p>
-            <a href="#articles" data-filter-link="Online Business">गाइड देखें →</a>
-          </article>
-          <article class="earning-card">
-            <div class="icon">🌾</div>
-            <h3>खेती और लोकल काम</h3>
-            <p>स्थानीय उत्पाद, कृषि-आधारित काम और आसपास की जरूरतों से जुड़े अवसरों को समझें।</p>
-            <a href="#articles">आइडिया देखें →</a>
-          </article>
-          <article class="earning-card">
-            <div class="icon">📱</div>
-            <h3>मोबाइल से स्किल</h3>
-            <p>मोबाइल से Canva, वीडियो एडिटिंग, लेखन और AI जैसे कौशल की शुरुआत करें।</p>
-            <a href="#articles" data-filter-link="Mobile Earning">गाइड देखें →</a>
-          </article>
-          <article class="earning-card">
-            <div class="icon">🛵</div>
-            <h3>डिलीवरी & सर्विस</h3>
-            <p>अपने शहर में डिलीवरी, रिपेयर, ट्यूशन या दूसरी स्थानीय सेवाओं के अवसर खोजें।</p>
-            <a href="#categories">और विकल्प →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- People & Safety -->
-    <section class="people-section">
-      <div class="container people-box">
-        <div class="story-panel reveal">
-          <div class="kicker">छोटी शुरुआत, बड़ा सफर</div>
-          <h2>कमाई का मतलब सिर्फ ऑनलाइन काम नहीं</h2>
-          <p style="color:#806b55;margin-top:0;">हम ऐसे रास्तों की जानकारी भी देंगे जो छोटे शहरों में वास्तव में शुरू किए जा सकते हैं — स्किल, लोकल सर्विस, छोटा व्यापार और डिजिटल काम।</p>
-          <div class="story-person">
-            <div class="story-avatar">💻</div>
-            <div><strong>स्किल सीखकर काम</strong><span>पहले सैंपल बनाएं, फिर भरोसेमंद क्लाइंट तलाशें।</span></div>
-          </div>
-          <div class="story-person">
-            <div class="story-avatar">📱</div>
-            <div><strong>मोबाइल से शुरुआत</strong><span>लैपटॉप न हो तो भी कई शुरुआती डिजिटल स्किल सीखी जा सकती हैं।</span></div>
-          </div>
-          <div class="story-person">
-            <div class="story-avatar">🏪</div>
-            <div><strong>अपने शहर में अवसर</strong><span>लोकल दुकानों और छोटे व्यवसायों को डिजिटल सेवाएं देकर शुरुआत करें।</span></div>
-          </div>
-        </div>
-
-        <div class="safety-panel reveal">
-          <div class="kicker">सुरक्षित कमाई</div>
-          <h2>पहले सीखें, फिर कमाएं</h2>
-          <p style="color:#806b55;">हमारी कोशिश है कि कमाई की जानकारी के साथ धोखाधड़ी से बचने की जानकारी भी मिले।</p>
-          <ul class="safe-list">
-            <li>नौकरी के नाम पर पहले पैसे मांगने वाले ऑफर से सावधान रहें।</li>
-            <li>OTP, PIN, पासवर्ड और बैंक जानकारी किसी को न दें।</li>
-            <li>बहुत ज्यादा कमाई के आसान वादों की स्वतंत्र जांच करें।</li>
-            <li>पहले छोटी शुरुआत करें और काम/ग्राहक की पुष्टि करें।</li>
-          </ul>
-          <a class="btn" href="#faq" style="margin-top:10px;">सुरक्षा के सवाल देखें →</a>
-        </div>
-      </div>
-    </section>
 
     <!-- Categories Section -->
     <section id="categories">
